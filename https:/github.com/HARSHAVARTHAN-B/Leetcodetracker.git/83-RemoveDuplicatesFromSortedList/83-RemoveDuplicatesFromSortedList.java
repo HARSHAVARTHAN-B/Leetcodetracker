@@ -1,0 +1,16 @@
+// Last updated: 12/22/2026, 2:29:52 PM
+class Solution {
+    public ListNode deleteDuplicates(ListNode head) {
+        ListNode node = head;
+        while(node!=null && node.next!=null){
+            if(node.next.val == node.val){
+
+            node.next = node.next.next;
+        }
+        else{
+            node = node.next;
+        }
+    }
+    return head;
+}
+}
